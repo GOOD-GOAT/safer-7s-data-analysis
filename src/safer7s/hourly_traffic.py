@@ -6,14 +6,20 @@ where counted, a Saturday. Sites placed north of Northern by their reference cro
 sites whose cross street can't be placed are kept (they lie on the study streets between the corridor ends
 as far as can be told) and listed.
 
-This is measured data only. Estimates for other days of the week (day-of-week factors) are a separate,
-labelled step.
+Sunday was not counted. It is ESTIMATED as Saturday's hourly traffic x SUNDAY_TO_SATURDAY, the
+Sunday/Saturday ratio for Arizona urban sites in FHWA's Traffic Monitoring Guide (2016), Figure 3-4,
+p. 3-22 (Sunday about 76.5% of average daily traffic, Saturday about 100%; read from the chart).
+ADOT has no permanent counter on any of the five study streets (checked 2026-11-28), so no local
+day-of-week factor exists. Monday-Friday all use the one counted weekday.
 """
 from __future__ import annotations
 
 import pandas as pd
 
 from . import paths
+
+SUNDAY_TO_SATURDAY = 0.765
+SUNDAY_SOURCE = "FHWA Traffic Monitoring Guide (2016), Figure 3-4, p. 3-22: Arizona urban sites, Sunday about 76.5% and Saturday about 100% of average daily traffic (read from the chart)"
 
 
 def hourly_traffic(site_placement: list[dict]) -> dict:
@@ -43,5 +49,8 @@ def hourly_traffic(site_placement: list[dict]) -> dict:
             block["saturday_to_weekday_ratio"] = round(float(ratio), 3)
             block["saturday_sites"] = [int(x) for x in both]
             block["saturday_dates"] = sorted(s_b["date"].unique().tolist())
+            block["sunday_estimated"] = [int(round(v * SUNDAY_TO_SATURDAY)) for v in block["saturday"]]
+            block["sunday_ratio_to_saturday"] = SUNDAY_TO_SATURDAY
+            block["sunday_source"] = SUNDAY_SOURCE
         out[street] = block
     return out
