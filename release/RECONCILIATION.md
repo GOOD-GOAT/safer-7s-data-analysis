@@ -46,6 +46,8 @@ Starts 2025-05-21 (ADR 0003). The confirmed part runs from 2025-05-21 to 2025-12
 | 2025's rate (101 crashes, 29 injured a year) | 92 crashes, 26 injured | **133 crashes, 39 injured** |
 | 2021-2025 average (129 crashes, 47 injured a year) | 117 crashes, 43 injured | **158 crashes, 55 injured** |
 
+**Decided (Jeremy, 2026-11-28; home ADR 0002): the counter uses the 2021-2025 average.** The 2025-rate row is kept for the method page.
+
 ## Crash types and counts
 
 | Figure | Handoff | Recomputed |

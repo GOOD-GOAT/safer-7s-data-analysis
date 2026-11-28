@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-11-28T18:34:25Z",
+  "built": "2026-11-28T18:37:55Z",
   "as_of": "2026-11-28",
   "crash_years": "2021-2025",
   "crash_records_through": "2025-12-31",
@@ -1006,8 +1006,12 @@
   "as_of": "2026-11-28",
   "weekdays_estimated": 237,
   "method": "pattern",
+  "estimate_rate": "2021-2025 average (ADR 0002)",
   "crashes": {
    "confirmed": 41.0,
+   "estimated": 116.8,
+   "total": 157.8,
+   "estimated_per_weekday": 0.4929,
    "per_year_2021_2025": 128.5,
    "per_year_2025": 101.0,
    "estimate_at_2025_rate": 91.7,
@@ -1017,6 +1021,9 @@
   },
   "persons_injured": {
    "confirmed": 12.1,
+   "estimated": 42.9,
+   "total": 54.9,
+   "estimated_per_weekday": 0.1809,
    "per_year_2021_2025": 47.2,
    "per_year_2025": 29.1,
    "estimate_at_2025_rate": 26.4,

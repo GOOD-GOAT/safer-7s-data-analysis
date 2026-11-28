@@ -45,6 +45,10 @@ def test_counter(d):
     assert c["crashes"]["confirmed"] == pytest.approx(41.0, abs=0.5)
     assert c["crashes"]["per_year_2021_2025"] == pytest.approx(128.5, abs=0.5)
     assert c["persons_injured"]["confirmed"] == pytest.approx(12.1, abs=0.5)
+    # ADR 0002: the estimate uses the 2021-2025 average
+    assert c["estimate_rate"].startswith("2021-2025 average")
+    assert c["crashes"]["total"] == pytest.approx(157.8, abs=0.5)
+    assert c["persons_injured"]["total"] == pytest.approx(54.9, abs=0.5)
 
 
 def test_reverse_lane_use_evening_rose_ln(d):

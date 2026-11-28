@@ -103,14 +103,20 @@ def counter_block(c, t, t_inj, as_of: dt.date) -> dict:
     last = dt.date.fromisoformat(base["confirmed_through"])
     n_est = R.weekdays(last + dt.timedelta(1), as_of)
     out = {"start": base["start"], "confirmed_through": base["confirmed_through"], "as_of": base["as_of"],
-           "weekdays_estimated": n_est, "method": "pattern"}
+           "weekdays_estimated": n_est, "method": "pattern",
+           "estimate_rate": "2021-2025 average (ADR 0002)"}
     for label, table, value in (("crashes", t, "crashes"), ("persons_injured", t_inj, "persons_injured")):
         by_year = excess_by_year(c, table, value)
         y2025 = next(r for r in by_year if r["year"] == 2025)
         per_wd_2025 = y2025["excess"] / R.weekdays(dt.date(2025, 1, 1), dt.date(2025, 12, 31))
         b = base[label]
         out[label] = {
+            # what the counter shows (ADR 0002): confirmed + estimate at the 2021-2025 average
             "confirmed": _r(b["confirmed"], 1),
+            "estimated": _r(b["estimated_since_last_record"], 1),
+            "total": _r(b["total"], 1),
+            "estimated_per_weekday": _r(b["per_weekday_2021_2025"], 4),
+            # alternatives, for the method page
             "per_year_2021_2025": _r(b["per_year_2021_2025"], 1),
             "per_year_2025": y2025["excess"],
             "estimate_at_2025_rate": _r(per_wd_2025 * n_est, 1),
