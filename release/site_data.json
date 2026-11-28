@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-11-28T18:37:55Z",
+  "built": "2026-11-28T18:56:06Z",
   "as_of": "2026-11-28",
   "crash_years": "2021-2025",
   "crash_records_through": "2025-12-31",
@@ -15,7 +15,8 @@
    "reverse-lanes-study-appendices-2021.pdf": "82d3eeaf4ec4829bfa9d9a2a611fdec91c360c7b5ea6cdeefec8598b7d1849f4",
    "Crash_Data.zip": "0136e90ac9828d43d932e180271c2ca459a055b329803c17cc302d5a37729341",
    "Intersection_Data.zip": "392bb4b8e32073dd7eb6ddc4308fea7baa44acf5294e805fce2222b2d543a1f8",
-   "Segment_Data.zip": "91aba6632e1b97a6619ed7d87b650147a6ba2b398c518a071ad9492ffd07a676"
+   "Segment_Data.zip": "91aba6632e1b97a6619ed7d87b650147a6ba2b398c518a071ad9492ffd07a676",
+   "midtown_roads_2026-11-28.json": "9195b55a46e7b4e7d0ccee6981714cf87a69abc588d0504876a8794e15102382"
   }
  },
  "street_rates": [

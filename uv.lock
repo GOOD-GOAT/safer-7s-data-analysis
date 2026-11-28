@@ -718,6 +718,7 @@ dependencies = [
     { name = "openpyxl" },
     { name = "pandas" },
     { name = "pdfplumber" },
+    { name = "pillow" },
     { name = "pyarrow" },
     { name = "xlrd" },
 ]
@@ -732,6 +733,7 @@ requires-dist = [
     { name = "openpyxl", specifier = ">=3.1" },
     { name = "pandas", specifier = ">=2.2" },
     { name = "pdfplumber", specifier = ">=0.11" },
+    { name = "pillow", specifier = ">=13.0.0" },
     { name = "pyarrow", specifier = ">=17" },
     { name = "xlrd", specifier = ">=2.0" },
 ]

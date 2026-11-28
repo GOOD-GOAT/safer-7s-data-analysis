@@ -197,7 +197,29 @@ def build(as_of: dt.date | None = None) -> dict:
     }
     RELEASE.mkdir(exist_ok=True)
     (RELEASE / "site_data.json").write_text(json.dumps(data, indent=1, default=str))
+    write_map_data(c)
     return data
+
+
+WINDOW_CODE = {"am": 1, "pm": 2, "outside": 3, "other": 0}
+
+
+def write_map_data(c: pd.DataFrame) -> None:
+    """Per-crash points for the corridor heat map and hour-by-weekday counts for the time heat map.
+
+    crash_points.json: {"fields": [...], "rows": [[lat, lon, street_index, window_code, weekday, persons_injured], ...]}
+    window_code: 1 AM reverse, 2 PM reverse, 3 outside reverse hours (weekday counted hours), 0 other.
+    time_grid.json: {street: [[weekday, hour, crashes], ...]} over all days and hours, 2021-2025.
+    """
+    streets = list(cr.STREETS)
+    rows = [[round(r.latitude, 5), round(r.longitude, 5), streets.index(r.street), WINDOW_CODE[r.window],
+             int(r.weekday), int(r.persons_injured)] for r in c.itertuples()]
+    (RELEASE / "crash_points.json").write_text(json.dumps(
+        {"streets": streets, "fields": ["lat", "lon", "street", "window", "weekday", "persons_injured"],
+         "window_codes": {"1": "am reverse", "2": "pm reverse", "3": "outside reverse hours", "0": "other"},
+         "years": "2021-2025", "rows": rows}, separators=(",", ":")))
+    grid = {s: g.groupby(["weekday", "hour"]).size().reset_index().values.tolist() for s, g in c.groupby("street")}
+    (RELEASE / "time_grid.json").write_text(json.dumps({"years": "2021-2025", "fields": ["weekday", "hour", "crashes"], "streets": grid}, separators=(",", ":")))
 
 
 if __name__ == "__main__":

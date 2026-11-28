@@ -21,6 +21,12 @@ The copies GOOD|GOAT holds. The City publishes the study at https://www.phoenix.
 | `data/raw/2021-study/reverse-lanes-study-2021.pdf` | `c29c007f0e46a05ac626e13b4d6cece36de44752c9076b9238e02811d215a1f0` | The study (project ST89340552-1). |
 | `data/raw/2021-study/reverse-lanes-study-appendices-2021.pdf` | `82d3eeaf4ec4829bfa9d9a2a611fdec91c360c7b5ea6cdeefec8598b7d1849f4` | Appendices. E and F hold the November 27 and 29, 2018 turning counts (Traffic Research & Analysis). |
 
+## OpenStreetMap street extract (background map only)
+
+| File | SHA-256 | Contents |
+|---|---|---|
+| `data/raw/osm/midtown_roads_2026-11-28.json` | `9195b55a46e7b4e7d0ccee6981714cf87a69abc588d0504876a8794e15102382` | Roads and light rail in 33.452-33.572 N, 112.115-112.030 W, from the Overpass API (overpass-api.de), OSM data as of 2026-11-28T18:50:51Z. (c) OpenStreetMap contributors, ODbL 1.0. It is used only to draw `release/basemap.webp`, never in any calculation. |
+
 ## Reference (not an input)
 
 `reference/chat-handoff_2026-11-28_site_data.json` is the Chat agent's results from 2026-11-28. Reconciliation checks the recomputed figures against it. Nothing on the site reads it.

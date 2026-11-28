@@ -9,6 +9,7 @@ dependencies = [
   "xlrd>=2.0",
   "pyarrow>=17",
   "pdfplumber>=0.11",
+  "pillow>=13.0.0",
 ]
 
 [dependency-groups]

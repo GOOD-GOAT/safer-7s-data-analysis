@@ -1,0 +1,13 @@
+{
+ "west": -112.108,
+ "east": -112.038,
+ "south": 33.46,
+ "north": 33.56,
+ "width": 1200,
+ "height": 2056,
+ "cos_lat": 0.8337894781902777,
+ "k": 20560.174470015547,
+ "attribution": "Street map: (c) OpenStreetMap contributors, ODbL (openstreetmap.org/copyright)",
+ "osm_extract": "midtown_roads_2026-11-28.json",
+ "osm_timestamp": "2026-11-28T18:50:51Z"
+}
