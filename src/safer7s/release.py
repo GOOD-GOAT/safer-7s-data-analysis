@@ -142,7 +142,7 @@ def tube_daily(lats: pd.DataFrame) -> dict:
     per_site["in_reach"] = per_site["latitude"].between(cr.LAT_SOUTH, cr.LAT_NORTH)
     inr = per_site[per_site["in_reach"]]
     return {"weekday_two_way_average_in_reach": {s: int(round(v)) for s, v in inr.groupby("study_street")["volume"].mean().items()},
-            "sites": per_site.to_dict(orient="records")}
+            "sites": per_site.astype(object).where(per_site.notna(), None).to_dict(orient="records")}
 
 
 def reverse_lane_use() -> list[dict]:
@@ -198,7 +198,7 @@ def build(as_of: dt.date | None = None) -> dict:
         "notes": r["notes"],
     }
     RELEASE.mkdir(exist_ok=True)
-    (RELEASE / "site_data.json").write_text(json.dumps(data, indent=1, default=str))
+    (RELEASE / "site_data.json").write_text(json.dumps(data, indent=1, default=str, allow_nan=False))
     write_map_data(c)
     return data
 
