@@ -80,6 +80,12 @@ These handoff figures need the 2018 counts in the 2021 study's appendices (E and
 
 They also include about 950 restricted left turns in one day, which needs a list of which turns are restricted. None of these goes on the site until it is reproduced here.
 
+## Handoff statements about the 2021 study, checked against its text
+
+- **"It never calculated a crash rate":** not accurate. Page 1 says both corridors "experience crash rates that exceed the statewide averages" (its comparison is of crash-severity distributions against statewide figures). What holds: it never compared crashes **per mile driven** in reverse hours with other hours or with nearby streets.
+- **"It saw the turn violations and didn't analyze them":** not accurate. Sections 11-12 (pp. 67-71) model prohibited left turns, but only for intersection **delay**, not for crashes.
+- **"Same-direction sideswipes 2.3 times":** the study gives 2.2 times the statewide average for 7th St during reversible operation (Section 9). The 2.3x comparison of reverse hours against off-hours is the handoff's own figure.
+
 ## Data anomalies in the City's files (totals agree; not parsing errors)
 
 - 7th Ave & Thomas, PM 6:15: northbound through = 0, against about 200-236 on either side.
