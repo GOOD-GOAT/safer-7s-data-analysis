@@ -192,6 +192,8 @@ def build(as_of: dt.date | None = None) -> dict:
         "comparison_pattern": {"crashes": {w: _r(R.pooled_ratio(t, R.COMPARISON, w), 3) for w in ("am", "pm", "reverse")},
                                "persons_injured": {w: _r(R.pooled_ratio(ti, R.COMPARISON, w), 3) for w in ("am", "pm", "reverse")}},
         "segment_rates": segment_rates(c, r["stretches"], lats, r["weekdays"]),
+        # the nearby streets' pooled crash rate per million vehicle-miles in each window: the map's yardstick
+        "comparison_rate": {w: _r(R.pooled_rate(t, R.COMPARISON, w)) for w in ("am", "pm", "reverse", "outside")},
         "crash_profile": crash_profile(c),
         "excess_2021_2025": excess,
         "excess_by_year": {"crashes": excess_by_year(c, t), "persons_injured": excess_by_year(c, ti, "persons_injured")},
