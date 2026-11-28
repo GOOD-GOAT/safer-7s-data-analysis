@@ -23,8 +23,8 @@ Handoff → **recomputed**. Every ratio agrees to within 0.04. Vehicle-miles her
 | Crashes, street against street | not given | **505** (414 + 91) |
 | Persons injured, own outside rate | 178 (116 + 62) | **181** (119 + 62) |
 | Persons injured, surrounding-streets pattern | 217 (137 + 80) | **236** (149 + 87) |
-| Per year, crashes | 105-130 | **108-129** |
-| Per year, persons injured | 35-45 | **36-47** |
+| Per year, crashes | 105-130 | **108-129** (own and pattern); **101-129** with street against street |
+| Per year, persons injured | 35-45 | **36-47** (own and pattern); **33-47** with street against street |
 
 **Persons injured, pattern method:** this uses the comparison streets' *injury* pattern: their injury rate in reverse hours is 0.84× their other hours. The handoff appears to have applied their *crash* pattern (0.905×) to injuries. The injury pattern follows the glossary's definition of excess persons injured.
 
