@@ -1,0 +1,56 @@
+"""Pins the published figures. If a code change moves any of these, the test fails and the change
+has to be explained in the reconciliation before the site can show the new number."""
+import datetime as dt
+
+import pytest
+
+from safer7s import release
+
+
+@pytest.fixture(scope="module")
+def d():
+    return release.build(dt.date(2026, 11, 28))
+
+
+def rate(d, street):
+    return next(r for r in d["street_rates"] if r["street"] == street)
+
+
+def test_reverse_hour_ratios(d):
+    assert rate(d, "7th St")["reverse_ratio"] == pytest.approx(1.62, abs=0.005)
+    assert rate(d, "7th St")["pm_ratio"] == pytest.approx(2.22, abs=0.005)
+    assert rate(d, "7th Ave")["reverse_ratio"] == pytest.approx(1.36, abs=0.005)
+    assert rate(d, "7th Ave")["pm_ratio"] == pytest.approx(1.67, abs=0.005)
+    for s in ("16th St", "19th Ave", "Central Ave"):
+        assert 0.7 <= rate(d, s)["reverse_ratio"] <= 1.0
+
+
+def test_comparison_pattern(d):
+    assert d["comparison_pattern"]["crashes"]["reverse"] == pytest.approx(0.905, abs=0.001)
+
+
+def test_excess_2021_2025(d):
+    tot = {}
+    for r in d["excess_2021_2025"]:
+        key = (r["measure"], r["method"])
+        tot[key] = tot.get(key, 0) + r["excess"]
+    assert tot[("crashes", "pattern")] == pytest.approx(642.7, abs=1)
+    assert tot[("crashes", "own")] == pytest.approx(538.2, abs=1)
+    assert tot[("persons_injured", "pattern")] == pytest.approx(235.8, abs=1)
+
+
+def test_counter(d):
+    c = d["counter"]
+    assert c["start"] == "2025-05-21" and c["confirmed_through"] == "2025-12-31"
+    assert c["crashes"]["confirmed"] == pytest.approx(41.0, abs=0.5)
+    assert c["crashes"]["per_year_2021_2025"] == pytest.approx(128.5, abs=0.5)
+    assert c["persons_injured"]["confirmed"] == pytest.approx(12.1, abs=0.5)
+
+
+def test_reverse_lane_use_evening_rose_ln(d):
+    r = next(x for x in d["reverse_lane_use"] if x["site"].endswith("Rose Ln") and "7th St" in x["site"] and x["direction"] == "NB")
+    assert r["reverse_lane_per_hour"] == pytest.approx(17.0, abs=0.1) and r["share"] == pytest.approx(0.011, abs=0.001)
+
+
+def test_sources_fingerprinted(d):
+    assert d["meta"]["sources"]["Crash_Data.zip"] == "0136e90ac9828d43d932e180271c2ca459a055b329803c17cc302d5a37729341"
