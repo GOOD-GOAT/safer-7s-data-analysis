@@ -77,5 +77,13 @@ def test_lane_load(d):
     assert all(s["regular_lanes"] == 3 for s in ev["sites"]) and all(s["regular_lanes"] == 2 for s in am["sites"])
 
 
+def test_adot_costs(d):
+    # ADOT 2024 Crash Facts Table 1-5 applied per excess crash: about $5.9M a year, $3.8M in the evening
+    c = d["costs"]
+    assert c["reverse_hours"]["adot_per_year"] == pytest.approx(5_860_000, abs=50_000)
+    assert c["evening"]["adot_per_year"] == pytest.approx(3_780_000, abs=50_000)
+    assert c["reverse_hours"]["economic_per_year"] < c["reverse_hours"]["adot_per_year"] < c["reverse_hours"]["comprehensive_per_year"]
+
+
 def test_cost_per_excess_crash(d):
     assert d["costs"]["economic_per_excess_crash"] == pytest.approx(33_000, abs=1_500)

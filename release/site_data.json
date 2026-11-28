@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-11-28T20:58:57Z",
+  "built": "2026-11-28T21:15:27Z",
   "as_of": "2026-11-28",
   "crash_years": "2021-2025",
   "crash_records_through": "2025-12-31",
@@ -16,6 +16,7 @@
    "Crash_Data.zip": "0136e90ac9828d43d932e180271c2ca459a055b329803c17cc302d5a37729341",
    "Intersection_Data.zip": "392bb4b8e32073dd7eb6ddc4308fea7baa44acf5294e805fce2222b2d543a1f8",
    "Segment_Data.zip": "91aba6632e1b97a6619ed7d87b650147a6ba2b398c518a071ad9492ffd07a676",
+   "2024-crash-facts_economic-loss-page.png": "25c01c3eaf252ed0221d7594dcde7c84b7d463c9ba5b7662c93d2531d44ac43a",
    "midtown_roads_2026-11-28.json": "9195b55a46e7b4e7d0ccee6981714cf87a69abc588d0504876a8794e15102382"
   }
  },
@@ -1320,6 +1321,7 @@
   "sources": {
    "unit_costs": "FHWA Crash Costs for Highway Safety Analysis fact sheet, FHWA-SA-25-021 (Oct 2025), per crash, 2024 dollars",
    "city_cost": "Burgess & Niple, 7's Reverse Lane Study (Dec 2021), pp. 3-4: reverse-lane sign removal and replacement, 2021 dollars",
+   "adot": "ADOT, 2024 Arizona Motor Vehicle Crash Facts, Table 1-5 State Adjusted Crash Costs (per person injured; per crash for property damage only)",
    "inflation": "USDOT Benefit-Cost Analysis Guidance, 2026 Update (Dec 2025), Table A-7, 2021 to 2024 multiplier 1.14"
   },
   "fatal_excluded": true,
@@ -1334,7 +1336,8 @@
     "no_injury": 100.1
    },
    "economic_per_year": 4300000.0,
-   "comprehensive_per_year": 13970000.0
+   "comprehensive_per_year": 13970000.0,
+   "adot_per_year": 5840000.0
   },
   "evening": {
    "excess_per_year": {
@@ -1344,7 +1347,8 @@
     "no_injury": 81.0
    },
    "economic_per_year": 2980000.0,
-   "comprehensive_per_year": 8980000.0
+   "comprehensive_per_year": 8980000.0,
+   "adot_per_year": 3760000.0
   },
   "economic_per_excess_crash": 33130.0
  },

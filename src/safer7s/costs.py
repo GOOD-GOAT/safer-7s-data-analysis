@@ -1,4 +1,6 @@
-"""What the excess crashes cost the public each year, against the City's own estimate for the sign change.
+"""What the excess crashes cost the public each year (FHWA direct and comprehensive costs; ADOT's state-adjusted costs).
+
+The City sign-change figure is kept in the release for the record only; the site no longer compares with it (claims rules).
 
 Unit costs: FHWA, "Crash Costs for Highway Safety Analysis" fact sheet FHWA-SA-25-021 (October 2025),
 per CRASH by most severe injury (KABCO), 2024 dollars:
@@ -27,11 +29,20 @@ FHWA_2024 = {  # per crash, 2024 $ (FHWA-SA-25-021)
     "possible": {"economic": 53_000, "comprehensive": 204_600},     # C
     "no_injury": {"economic": 18_100, "comprehensive": 18_100},     # O (property damage only)
 }
+# Arizona's own values (Jeremy, 2026-11-28): ADOT, 2024 Arizona Motor Vehicle Crash Facts, Table 1-5 "State Adjusted
+# Crash Costs" (source line: FHWA, Crash Costs for Highway Safety Analysis). ADOT applies the injury values per PERSON
+# (its statewide totals divide to 1,228 killed, 3,580 serious, 24,087 minor, 26,759 possible) and the property-damage
+# value per crash (82,614). The analysis counts excess CRASHES by their most severe injury, so applying these values
+# per crash undercounts crashes that injure more than one person: the result is a floor, not an estimate of the whole.
+# ADOT calls the result "economic loss", but a $9.5M fatality value implies quality-of-life losses are included, so the
+# site never calls it "direct costs".
+ADOT_2024 = {"serious": 550_499, "minor": 149_132, "possible": 103_145, "no_injury": 10_680}
 CITY_SIGN_CHANGE_2021 = {"7th Ave": 1_050_000, "7th St": 1_250_000}
 USDOT_2021_TO_2024 = 1.14
 SOURCES = {
     "unit_costs": "FHWA Crash Costs for Highway Safety Analysis fact sheet, FHWA-SA-25-021 (Oct 2025), per crash, 2024 dollars",
     "city_cost": "Burgess & Niple, 7's Reverse Lane Study (Dec 2021), pp. 3-4: reverse-lane sign removal and replacement, 2021 dollars",
+    "adot": "ADOT, 2024 Arizona Motor Vehicle Crash Facts, Table 1-5 State Adjusted Crash Costs (per person injured; per crash for property damage only)",
     "inflation": "USDOT Benefit-Cost Analysis Guidance, 2026 Update (Dec 2025), Table A-7, 2021 to 2024 multiplier 1.14",
 }
 
@@ -70,6 +81,7 @@ def cost_comparison(crashes: pd.DataFrame, stretch: pd.DataFrame, n_weekdays: in
         for kind in ("economic", "comprehensive"):
             # a class whose excess comes out negative contributes nothing (never a saving)
             block[f"{kind}_per_year"] = round(sum(max(0.0, ex[s]) * FHWA_2024[s][kind] for s in ex.index), -4)
+        block["adot_per_year"] = round(sum(max(0.0, ex[s]) * ADOT_2024[s] for s in ex.index), -4)
         res[label] = block
     # The live economic-loss counter: the counter's excess crashes x the average direct cost of one excess crash
     # (2021-2025 severity mix, pattern method), so it moves in step with the crash counter.

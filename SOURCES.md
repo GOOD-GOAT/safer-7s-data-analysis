@@ -21,6 +21,14 @@ The copies GOOD|GOAT holds. The City publishes the study at https://www.phoenix.
 | `data/raw/2021-study/reverse-lanes-study-2021.pdf` | `c29c007f0e46a05ac626e13b4d6cece36de44752c9076b9238e02811d215a1f0` | The study (project ST89340552-1). |
 | `data/raw/2021-study/reverse-lanes-study-appendices-2021.pdf` | `82d3eeaf4ec4829bfa9d9a2a611fdec91c360c7b5ea6cdeefec8598b7d1849f4` | Appendices. E and F hold the November 27 and 29, 2018 turning counts (Traffic Research & Analysis). |
 
+## 2024: ADOT, Arizona Motor Vehicle Crash Facts, "State Adjusted Crash Costs" (Table 1-5)
+
+Supplied by Jeremy Thacker on 2026-11-28 as a screenshot of the report's "Statewide Economic Loss Due to Motor Vehicle Crashes" page (Tables 1-4 and 1-5; source line "Crash Costs for Highway Safety Analysis (FHWA)"). The edition is identified as 2024 because the statewide fatality total divided by the fatality cost gives 1,228 deaths, ADOT's published 2024 count. The report is at https://azdot.gov/sites/default/files/2025-07/2024-Crash-Facts.pdf. azdot.gov refuses automated downloads, so the PDF itself is not archived here yet. Adding it, and checking the page number and the basis text, is an open item.
+
+| File | SHA-256 | Contents |
+|---|---|---|
+| `data/raw/adot/2024-crash-facts_economic-loss-page.png` | `25c01c3eaf252ed0221d7594dcde7c84b7d463c9ba5b7662c93d2531d44ac43a` | Per-unit costs: fatality $9,515,371; suspected serious injury $550,499; suspected minor injury $149,132; possible injury $103,145; property damage only $10,680. The statewide totals show the injury values apply per person and the property-damage value per crash. Used only for the "Arizona's own crash costs" line (`costs.*.adot_per_year`). |
+
 ## OpenStreetMap street extract (background map only)
 
 | File | SHA-256 | Contents |
