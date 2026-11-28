@@ -84,7 +84,7 @@ They also include about 950 restricted left turns in one day, which needs a list
 
 - **"It never calculated a crash rate":** not accurate. Page 1 says both corridors "experience crash rates that exceed the statewide averages" (its comparison is of crash-severity distributions against statewide figures). What holds: it never compared crashes **per mile driven** in reverse hours with other hours or with nearby streets.
 - **"It saw the turn violations and didn't analyze them":** not accurate. Sections 11-12 (pp. 67-71) model prohibited left turns, but only for intersection **delay**, not for crashes.
-- **"Same-direction sideswipes 2.3 times":** the study gives 2.2 times the statewide average for 7th St during reversible operation (Section 9). The 2.3x comparison of reverse hours against off-hours is the handoff's own figure.
+- **"Same-direction sideswipes 2.3 times":** confirmed for 7th Avenue. The study says same-direction sideswipes occur "at 2.3 times the rate during standard" operation (Section 8). For 7th Street it gives a different comparison: sideswipes during reversible operation at 2.2 times the statewide average (Section 9).
 
 ## Data anomalies in the City's files (totals agree; not parsing errors)
 
