@@ -71,6 +71,10 @@ def cost_comparison(crashes: pd.DataFrame, stretch: pd.DataFrame, n_weekdays: in
             # a class whose excess comes out negative contributes nothing (never a saving)
             block[f"{kind}_per_year"] = round(sum(max(0.0, ex[s]) * FHWA_2024[s][kind] for s in ex.index), -4)
         res[label] = block
+    # The live economic-loss counter: the counter's excess crashes x the average direct cost of one excess crash
+    # (2021-2025 severity mix, pattern method), so it moves in step with the crash counter.
+    ex_all = excess_by_severity(crashes, vmt, n_weekdays)
+    res["economic_per_excess_crash"] = round(res["reverse_hours"]["economic_per_year"] / float(ex_all.clip(lower=0).sum()), -1)
     return res
 
 

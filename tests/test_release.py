@@ -74,3 +74,7 @@ def test_lane_load(d):
     assert ev["per_lane_if_shared_max"] == 577
     assert am["increase_pct_min"] == pytest.approx(15.7, abs=0.05) and am["increase_pct_max"] == pytest.approx(33.5, abs=0.05)
     assert all(s["regular_lanes"] == 3 for s in ev["sites"]) and all(s["regular_lanes"] == 2 for s in am["sites"])
+
+
+def test_cost_per_excess_crash(d):
+    assert d["costs"]["economic_per_excess_crash"] == pytest.approx(33_000, abs=1_500)
