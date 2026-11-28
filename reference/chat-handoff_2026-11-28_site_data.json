@@ -1,0 +1,697 @@
+{
+ "meta": {
+  "prepared": "2026-11-28",
+  "crash_years": "2021-2025",
+  "scope": "weekdays, McDowell Rd to Northern Ave",
+  "units": "crashes per million vehicle-miles",
+  "volume_source": "City of Phoenix 2026 intersection turning counts (7s Apr 28, others May 5, 2026)",
+  "reverse_hours": "weekdays 6-9 AM and 4-6 PM"
+ },
+ "street_rates": [
+  {
+   "street": "7th St",
+   "reverse": 12.3,
+   "outside": 7.7,
+   "ratio": 1.6,
+   "am": 8.3,
+   "pm": 17.0,
+   "am_ratio": 1.07,
+   "pm_ratio": 2.21,
+   "injury_ratio": 1.6,
+   "reverse_lanes": true
+  },
+  {
+   "street": "7th Ave",
+   "reverse": 8.5,
+   "outside": 6.3,
+   "ratio": 1.36,
+   "am": 6.9,
+   "pm": 10.5,
+   "am_ratio": 1.1,
+   "pm_ratio": 1.67,
+   "injury_ratio": 1.38,
+   "reverse_lanes": true
+  },
+  {
+   "street": "19th Ave",
+   "reverse": 9.1,
+   "outside": 9.2,
+   "ratio": 0.99,
+   "am": 9.2,
+   "pm": 9.1,
+   "am_ratio": 0.99,
+   "pm_ratio": 0.99,
+   "injury_ratio": 0.99,
+   "reverse_lanes": false
+  },
+  {
+   "street": "16th St",
+   "reverse": 8.0,
+   "outside": 8.4,
+   "ratio": 0.96,
+   "am": 6.5,
+   "pm": 9.6,
+   "am_ratio": 0.78,
+   "pm_ratio": 1.14,
+   "injury_ratio": 0.76,
+   "reverse_lanes": false
+  },
+  {
+   "street": "Central Ave",
+   "reverse": 5.3,
+   "outside": 7.2,
+   "ratio": 0.73,
+   "am": 5.1,
+   "pm": 5.5,
+   "am_ratio": 0.71,
+   "pm_ratio": 0.76,
+   "injury_ratio": 0.77,
+   "reverse_lanes": false
+  }
+ ],
+ "hourly_rate_7th_st": {
+  "15": 8.8,
+  "16": 16.8,
+  "17": 17.3,
+  "18": 9.0
+ },
+ "segment_rates": [
+  {
+   "street": "7th St",
+   "segment": "McDowell\u2013Thomas",
+   "reverse": 10.6,
+   "reverse_n": 159,
+   "outside": 7.4,
+   "outside_n": 118,
+   "pm": 13.7,
+   "pm_n": 97,
+   "ratio": 1.43,
+   "pm_ratio": 1.85
+  },
+  {
+   "street": "7th St",
+   "segment": "Thomas\u2013Indian School",
+   "reverse": 13.2,
+   "reverse_n": 189,
+   "outside": 7.0,
+   "outside_n": 103,
+   "pm": 18.6,
+   "pm_n": 128,
+   "ratio": 1.89,
+   "pm_ratio": 2.66
+  },
+  {
+   "street": "7th St",
+   "segment": "Indian School\u2013Camelback",
+   "reverse": 12.5,
+   "reverse_n": 173,
+   "outside": 7.4,
+   "outside_n": 106,
+   "pm": 16.3,
+   "pm_n": 105,
+   "ratio": 1.69,
+   "pm_ratio": 2.2
+  },
+  {
+   "street": "7th St",
+   "segment": "Camelback\u2013Bethany Home",
+   "reverse": 13.6,
+   "reverse_n": 179,
+   "outside": 8.9,
+   "outside_n": 121,
+   "pm": 19.1,
+   "pm_n": 113,
+   "ratio": 1.53,
+   "pm_ratio": 2.15
+  },
+  {
+   "street": "7th St",
+   "segment": "Bethany Home\u2013Glendale",
+   "reverse": 11.8,
+   "reverse_n": 147,
+   "outside": 6.8,
+   "outside_n": 85,
+   "pm": 17.7,
+   "pm_n": 95,
+   "ratio": 1.74,
+   "pm_ratio": 2.6
+  },
+  {
+   "street": "7th St",
+   "segment": "Glendale\u2013Northern",
+   "reverse": 11.9,
+   "reverse_n": 140,
+   "outside": 8.8,
+   "outside_n": 104,
+   "pm": 17.0,
+   "pm_n": 90,
+   "ratio": 1.35,
+   "pm_ratio": 1.93
+  },
+  {
+   "street": "7th Ave",
+   "segment": "McDowell\u2013Thomas",
+   "reverse": 4.1,
+   "reverse_n": 67,
+   "outside": 3.7,
+   "outside_n": 65,
+   "pm": 4.6,
+   "pm_n": 33,
+   "ratio": 1.11,
+   "pm_ratio": 1.24
+  },
+  {
+   "street": "7th Ave",
+   "segment": "Thomas\u2013Indian School",
+   "reverse": 11.0,
+   "reverse_n": 154,
+   "outside": 6.8,
+   "outside_n": 103,
+   "pm": 12.1,
+   "pm_n": 79,
+   "ratio": 1.62,
+   "pm_ratio": 1.78
+  },
+  {
+   "street": "7th Ave",
+   "segment": "Indian School\u2013Camelback",
+   "reverse": 12.7,
+   "reverse_n": 149,
+   "outside": 9.8,
+   "outside_n": 123,
+   "pm": 15.4,
+   "pm_n": 91,
+   "ratio": 1.3,
+   "pm_ratio": 1.57
+  },
+  {
+   "street": "7th Ave",
+   "segment": "Camelback\u2013Bethany Home",
+   "reverse": 10.6,
+   "reverse_n": 103,
+   "outside": 8.2,
+   "outside_n": 78,
+   "pm": 13.7,
+   "pm_n": 60,
+   "ratio": 1.29,
+   "pm_ratio": 1.67
+  },
+  {
+   "street": "7th Ave",
+   "segment": "Bethany Home\u2013Glendale",
+   "reverse": 7.9,
+   "reverse_n": 73,
+   "outside": 4.3,
+   "outside_n": 38,
+   "pm": 11.9,
+   "pm_n": 49,
+   "ratio": 1.84,
+   "pm_ratio": 2.77
+  },
+  {
+   "street": "7th Ave",
+   "segment": "Glendale\u2013Northern",
+   "reverse": 5.4,
+   "reverse_n": 46,
+   "outside": 5.3,
+   "outside_n": 42,
+   "pm": 5.9,
+   "pm_n": 23,
+   "ratio": 1.02,
+   "pm_ratio": 1.11
+  },
+  {
+   "street": "16th St",
+   "segment": "McDowell\u2013Thomas",
+   "reverse": 7.3,
+   "reverse_n": 71,
+   "outside": 7.4,
+   "outside_n": 84,
+   "pm": 8.6,
+   "pm_n": 41,
+   "ratio": 0.99,
+   "pm_ratio": 1.16
+  },
+  {
+   "street": "16th St",
+   "segment": "Thomas\u2013Indian School",
+   "reverse": 8.7,
+   "reverse_n": 84,
+   "outside": 10.3,
+   "outside_n": 113,
+   "pm": 11.6,
+   "pm_n": 56,
+   "ratio": 0.84,
+   "pm_ratio": 1.13
+  },
+  {
+   "street": "16th St",
+   "segment": "Indian School\u2013Camelback",
+   "reverse": 9.7,
+   "reverse_n": 102,
+   "outside": 11.2,
+   "outside_n": 145,
+   "pm": 12.9,
+   "pm_n": 67,
+   "ratio": 0.87,
+   "pm_ratio": 1.15
+  },
+  {
+   "street": "16th St",
+   "segment": "Camelback\u2013Bethany Home",
+   "reverse": 8.2,
+   "reverse_n": 85,
+   "outside": 8.3,
+   "outside_n": 102,
+   "pm": 11.1,
+   "pm_n": 58,
+   "ratio": 0.99,
+   "pm_ratio": 1.34
+  },
+  {
+   "street": "16th St",
+   "segment": "Bethany Home\u2013Glendale",
+   "reverse": 5.8,
+   "reverse_n": 45,
+   "outside": 5.5,
+   "outside_n": 48,
+   "pm": 4.3,
+   "pm_n": 17,
+   "ratio": 1.05,
+   "pm_ratio": 0.78
+  },
+  {
+   "street": "16th St",
+   "segment": "Glendale\u2013Northern",
+   "reverse": 7.7,
+   "reverse_n": 55,
+   "outside": 5.9,
+   "outside_n": 43,
+   "pm": 6.9,
+   "pm_n": 25,
+   "ratio": 1.31,
+   "pm_ratio": 1.17
+  },
+  {
+   "street": "19th Ave",
+   "segment": "McDowell\u2013Thomas",
+   "reverse": 10.8,
+   "reverse_n": 70,
+   "outside": 11.9,
+   "outside_n": 76,
+   "pm": 10.7,
+   "pm_n": 35,
+   "ratio": 0.91,
+   "pm_ratio": 0.9
+  },
+  {
+   "street": "19th Ave",
+   "segment": "Thomas\u2013Indian School",
+   "reverse": 5.8,
+   "reverse_n": 46,
+   "outside": 7.1,
+   "outside_n": 58,
+   "pm": 4.3,
+   "pm_n": 18,
+   "ratio": 0.82,
+   "pm_ratio": 0.61
+  },
+  {
+   "street": "19th Ave",
+   "segment": "Indian School\u2013Camelback",
+   "reverse": 11.0,
+   "reverse_n": 85,
+   "outside": 9.7,
+   "outside_n": 83,
+   "pm": 12.2,
+   "pm_n": 49,
+   "ratio": 1.13,
+   "pm_ratio": 1.26
+  },
+  {
+   "street": "19th Ave",
+   "segment": "Camelback\u2013Bethany Home",
+   "reverse": 9.2,
+   "reverse_n": 65,
+   "outside": 9.0,
+   "outside_n": 79,
+   "pm": 7.8,
+   "pm_n": 30,
+   "ratio": 1.02,
+   "pm_ratio": 0.87
+  },
+  {
+   "street": "19th Ave",
+   "segment": "Bethany Home\u2013Glendale",
+   "reverse": 7.3,
+   "reverse_n": 50,
+   "outside": 7.3,
+   "outside_n": 61,
+   "pm": 9.1,
+   "pm_n": 32,
+   "ratio": 1.0,
+   "pm_ratio": 1.25
+  },
+  {
+   "street": "19th Ave",
+   "segment": "Glendale\u2013Northern",
+   "reverse": 11.1,
+   "reverse_n": 76,
+   "outside": 10.6,
+   "outside_n": 85,
+   "pm": 11.3,
+   "pm_n": 38,
+   "ratio": 1.05,
+   "pm_ratio": 1.07
+  },
+  {
+   "street": "Central Ave",
+   "segment": "McDowell\u2013Thomas",
+   "reverse": 5.0,
+   "reverse_n": 34,
+   "outside": 6.5,
+   "outside_n": 48,
+   "pm": 5.5,
+   "pm_n": 18,
+   "ratio": 0.77,
+   "pm_ratio": 0.85
+  },
+  {
+   "street": "Central Ave",
+   "segment": "Thomas\u2013Indian School",
+   "reverse": 7.4,
+   "reverse_n": 53,
+   "outside": 9.5,
+   "outside_n": 76,
+   "pm": 7.7,
+   "pm_n": 28,
+   "ratio": 0.78,
+   "pm_ratio": 0.81
+  },
+  {
+   "street": "Central Ave",
+   "segment": "Indian School\u2013Camelback",
+   "reverse": 4.7,
+   "reverse_n": 38,
+   "outside": 6.7,
+   "outside_n": 56,
+   "pm": 5.0,
+   "pm_n": 19,
+   "ratio": 0.7,
+   "pm_ratio": 0.75
+  },
+  {
+   "street": "Central Ave",
+   "segment": "Camelback\u2013Bethany Home",
+   "reverse": 2.9,
+   "reverse_n": 25,
+   "outside": 5.4,
+   "outside_n": 48,
+   "pm": 3.7,
+   "pm_n": 16,
+   "ratio": 0.54,
+   "pm_ratio": 0.69
+  },
+  {
+   "street": "Central Ave",
+   "segment": "Bethany Home\u2013Glendale",
+   "reverse": 4.6,
+   "reverse_n": 37,
+   "outside": 6.7,
+   "outside_n": 48,
+   "pm": 4.1,
+   "pm_n": 15,
+   "ratio": 0.69,
+   "pm_ratio": 0.61
+  },
+  {
+   "street": "Central Ave",
+   "segment": "Glendale\u2013Northern",
+   "reverse": 7.3,
+   "reverse_n": 54,
+   "outside": 8.2,
+   "outside_n": 51,
+   "pm": 7.0,
+   "pm_n": 22,
+   "ratio": 0.89,
+   "pm_ratio": 0.85
+  }
+ ],
+ "crash_counts": [
+  {
+   "street": "7th St",
+   "all": 2445,
+   "reverse_hours": 989,
+   "center_lane_share_rev": 0.29,
+   "ss_same_share_rev": 0.32,
+   "fatal": 16,
+   "deaths": 16,
+   "fatal_rev": 1,
+   "ped_killed": 4,
+   "bike_killed": 1
+  },
+  {
+   "street": "7th Ave",
+   "all": 1714,
+   "reverse_hours": 593,
+   "center_lane_share_rev": 0.27,
+   "ss_same_share_rev": 0.27,
+   "fatal": 11,
+   "deaths": 13,
+   "fatal_rev": 1,
+   "ped_killed": 3,
+   "bike_killed": 0
+  },
+  {
+   "street": "16th St",
+   "all": 1716,
+   "reverse_hours": 444,
+   "center_lane_share_rev": 0.07,
+   "fatal": 12,
+   "fatal_rev": 0,
+   "ped_killed": 7,
+   "bike_killed": 1
+  },
+  {
+   "street": "19th Ave",
+   "all": 1644,
+   "reverse_hours": 392,
+   "center_lane_share_rev": 0.03,
+   "fatal": 16,
+   "fatal_rev": 0,
+   "ped_killed": 4,
+   "bike_killed": 0
+  },
+  {
+   "street": "Central Ave",
+   "all": 992,
+   "reverse_hours": 242,
+   "fatal": 6,
+   "fatal_rev": 0,
+   "ped_killed": 1,
+   "bike_killed": 0
+  }
+ ],
+ "avoidable_5yr": {
+  "7th St": {
+   "crashes": [
+    370,
+    436
+   ],
+   "pdo": [
+    320,
+    366
+   ],
+   "injury_crashes": [
+    58,
+    75
+   ],
+   "people_injured": [
+    116,
+    137
+   ],
+   "serious_fatal": [
+    7,
+    8
+   ]
+  },
+  "7th Ave": {
+   "crashes": [
+    158,
+    204
+   ],
+   "pdo": [
+    114,
+    147
+   ],
+   "injury_crashes": [
+    46,
+    57
+   ],
+   "people_injured": [
+    62,
+    80
+   ],
+   "serious_fatal": [
+    0,
+    0
+   ]
+  },
+  "both": {
+   "crashes": [
+    528,
+    640
+   ],
+   "pdo": [
+    434,
+    513
+   ],
+   "injury_crashes": [
+    104,
+    132
+   ],
+   "people_injured": [
+    178,
+    217
+   ]
+  },
+  "share_pm": 0.91,
+  "share_am": 0.09,
+  "excess_2024_2025": 220
+ },
+ "reverse_lane_use": [
+  {
+   "site": "7th St s/o Rose Ln",
+   "am_sb_vph": 279,
+   "am_share": 0.21,
+   "pm_nb_vph": 17,
+   "pm_share": 0.01
+  },
+  {
+   "site": "7th St s/o Clarendon Ave",
+   "am_sb_vph": 220,
+   "am_share": 0.19,
+   "pm_nb_vph": 36,
+   "pm_share": 0.02
+  },
+  {
+   "site": "7th St s/o Colter St",
+   "am_sb_vph": 298,
+   "am_share": 0.23,
+   "pm_nb_vph": 144,
+   "pm_share": 0.09
+  },
+  {
+   "site": "7th Ave s/o Rose Ln",
+   "am_sb_vph": 176,
+   "am_share": 0.2,
+   "pm_nb_vph": 104,
+   "pm_share": 0.09
+  },
+  {
+   "site": "7th Ave s/o Indianola Ave",
+   "am_sb_vph": 152,
+   "am_share": 0.13,
+   "pm_nb_vph": 95,
+   "pm_share": 0.06
+  },
+  {
+   "site": "7th Ave s/o Colter St",
+   "am_sb_vph": 170,
+   "am_share": 0.18,
+   "pm_nb_vph": 38,
+   "pm_share": 0.03
+  }
+ ],
+ "volume_2018_vs_2026": [
+  {
+   "street": "7th St",
+   "period": "AM southbound",
+   "v2018": 2016,
+   "v2026": 1392
+  },
+  {
+   "street": "7th St",
+   "period": "PM northbound",
+   "v2018": 2196,
+   "v2026": 1539
+  },
+  {
+   "street": "7th St",
+   "period": "Midday both directions",
+   "v2018": 1858,
+   "v2026": 1612
+  },
+  {
+   "street": "7th Ave",
+   "period": "AM southbound",
+   "v2018": 1849,
+   "v2026": 1156
+  },
+  {
+   "street": "7th Ave",
+   "period": "PM northbound",
+   "v2018": 2005,
+   "v2026": 1375
+  },
+  {
+   "street": "7th Ave",
+   "period": "Midday both directions",
+   "v2018": 1573,
+   "v2026": 1426
+  }
+ ],
+ "daily_volume": {
+  "2026_weekday_tube": {
+   "7th St": 28100,
+   "7th Ave": 25300,
+   "16th St": 17700,
+   "Central Ave": 15800,
+   "19th Ave": 12900
+  },
+  "2021_study_published": {
+   "7th St": [
+    46000,
+    65000
+   ],
+   "7th Ave": [
+    35000,
+    62000
+   ]
+  },
+  "implied_by_study_2018_counts": {
+   "7th St": 35000,
+   "7th Ave": 32000
+  }
+ },
+ "crashes_2014_2018_vs_2021_2025": {
+  "7th St": {
+   "old": 3989,
+   "new": 2731,
+   "rev_share_old": 0.441,
+   "rev_share_new": 0.402,
+   "fatal_old": 12,
+   "fatal_new": 18
+  },
+  "7th Ave": {
+   "old": 2262,
+   "new": 1714,
+   "rev_share_old": 0.411,
+   "rev_share_new": 0.346,
+   "fatal_old": 5,
+   "fatal_new": 11
+  }
+ },
+ "left_turns_restricted_one_day": {
+  "7th St": {
+   "am": 283,
+   "pm": 318
+  },
+  "7th Ave": {
+   "am": 162,
+   "pm": 186
+  },
+  "total_approx": 950,
+  "date": "2026-04-28"
+ }
+}
