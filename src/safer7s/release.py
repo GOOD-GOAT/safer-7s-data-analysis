@@ -17,6 +17,7 @@ from . import paths
 from . import rates as R
 from . import costs
 from . import lanes
+from . import hourly_traffic as HT
 
 RELEASE = paths.ROOT / "release"
 MILE_SEGMENTS = [("McDowell–Thomas", "MCDOWELL RD", "THOMAS RD"),
@@ -197,8 +198,10 @@ def build(as_of: dt.date | None = None) -> dict:
         "tube_counts": tube_daily(lats),
         "costs": costs.cost_comparison(c, r["stretches"], r["weekdays"]),
         "lane_load": lanes.lane_load(),
+        "hourly_traffic_counted": None,  # filled below from the tube-site placement
         "notes": r["notes"],
     }
+    data["hourly_traffic_counted"] = HT.hourly_traffic(data["tube_counts"]["sites"])
     RELEASE.mkdir(exist_ok=True)
     (RELEASE / "site_data.json").write_text(json.dumps(data, indent=1, default=str, allow_nan=False))
     write_map_data(c)
