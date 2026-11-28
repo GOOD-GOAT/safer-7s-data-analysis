@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-11-28T21:15:27Z",
+  "built": "2026-11-28T22:52:45Z",
   "as_of": "2026-11-28",
   "crash_years": "2021-2025",
   "crash_records_through": "2025-12-31",
@@ -1492,6 +1492,221 @@
    "per_lane_if_shared_max": 904,
    "per_lane_now_min": 502,
    "per_lane_now_max": 705
+  }
+ },
+ "am_vs_pm": {
+  "definition": "crash rate per million vehicle-miles in the window / the same street's rate outside reverse hours, weekdays 2021-2025",
+  "ratios": {
+   "7th St": {
+    "all": {
+     "am": 1.1,
+     "pm": 2.22
+    },
+    "sideswipe_same": {
+     "am": 2.06,
+     "pm": 5.04
+    },
+    "lane_change": {
+     "am": 2.09,
+     "pm": 5.39
+    },
+    "nb_left_turn": {
+     "am": 1.42,
+     "pm": 5.62
+    },
+    "sb_left_turn": {
+     "am": 1.37,
+     "pm": 1.36
+    },
+    "nb_only": {
+     "am": 0.8,
+     "pm": 3.69
+    },
+    "sb_only": {
+     "am": 1.76,
+     "pm": 1.4
+    }
+   },
+   "7th Ave": {
+    "all": {
+     "am": 1.1,
+     "pm": 1.67
+    },
+    "sideswipe_same": {
+     "am": 2.23,
+     "pm": 3.46
+    },
+    "lane_change": {
+     "am": 1.99,
+     "pm": 3.13
+    },
+    "nb_left_turn": {
+     "am": 1.04,
+     "pm": 5.04
+    },
+    "sb_left_turn": {
+     "am": 1.65,
+     "pm": 1.62
+    },
+    "nb_only": {
+     "am": 0.67,
+     "pm": 2.69
+    },
+    "sb_only": {
+     "am": 1.77,
+     "pm": 1.06
+    }
+   },
+   "nearby": {
+    "all": {
+     "am": 0.83,
+     "pm": 0.98
+    },
+    "sideswipe_same": {
+     "am": 0.78,
+     "pm": 0.91
+    },
+    "lane_change": {
+     "am": 0.74,
+     "pm": 1.01
+    },
+    "nb_left_turn": {
+     "am": 0.52,
+     "pm": 1.44
+    },
+    "sb_left_turn": {
+     "am": 0.86,
+     "pm": 1.17
+    },
+    "nb_only": {
+     "am": 0.65,
+     "pm": 1.12
+    },
+    "sb_only": {
+     "am": 0.96,
+     "pm": 0.83
+    }
+   }
+  },
+  "counts": {
+   "7th St": {
+    "all": {
+     "am": 359,
+     "pm": 630,
+     "outside": 638
+    },
+    "sideswipe_same": {
+     "am": 101,
+     "pm": 215,
+     "outside": 96
+    },
+    "lane_change": {
+     "am": 67,
+     "pm": 151,
+     "outside": 63
+    },
+    "nb_left_turn": {
+     "am": 26,
+     "pm": 90,
+     "outside": 36
+    },
+    "sb_left_turn": {
+     "am": 37,
+     "pm": 32,
+     "outside": 53
+    },
+    "nb_only": {
+     "am": 91,
+     "pm": 367,
+     "outside": 224
+    },
+    "sb_only": {
+     "am": 176,
+     "pm": 122,
+     "outside": 196
+    }
+   },
+   "7th Ave": {
+    "all": {
+     "am": 258,
+     "pm": 335,
+     "outside": 449
+    },
+    "sideswipe_same": {
+     "am": 69,
+     "pm": 91,
+     "outside": 59
+    },
+    "lane_change": {
+     "am": 50,
+     "pm": 67,
+     "outside": 48
+    },
+    "nb_left_turn": {
+     "am": 13,
+     "pm": 54,
+     "outside": 24
+    },
+    "sb_left_turn": {
+     "am": 25,
+     "pm": 21,
+     "outside": 29
+    },
+    "nb_only": {
+     "am": 56,
+     "pm": 191,
+     "outside": 159
+    },
+    "sb_only": {
+     "am": 135,
+     "pm": 69,
+     "outside": 146
+    }
+   },
+   "nearby": {
+    "all": {
+     "am": 493,
+     "pm": 585,
+     "outside": 1310
+    },
+    "sideswipe_same": {
+     "am": 82,
+     "pm": 96,
+     "outside": 231
+    },
+    "lane_change": {
+     "am": 52,
+     "pm": 71,
+     "outside": 154
+    },
+    "nb_left_turn": {
+     "am": 19,
+     "pm": 53,
+     "outside": 81
+    },
+    "sb_left_turn": {
+     "am": 30,
+     "pm": 41,
+     "outside": 77
+    },
+    "nb_only": {
+     "am": 121,
+     "pm": 208,
+     "outside": 408
+    },
+    "sb_only": {
+     "am": 175,
+     "pm": 152,
+     "outside": 401
+    }
+   }
+  },
+  "evening_nb_left_turn": {
+   "crashes": 144,
+   "turning_from_inside_lane": 82,
+   "hit_by_northbound_going_straight": 104,
+   "other_vehicle_in_center_lane": 68,
+   "away_from_intersections": 67
   }
  },
  "hourly_traffic_counted": {

@@ -18,6 +18,7 @@ from . import rates as R
 from . import costs
 from . import lanes
 from . import hourly_traffic as HT
+from . import am_pm
 
 RELEASE = paths.ROOT / "release"
 MILE_SEGMENTS = [("McDowell–Thomas", "MCDOWELL RD", "THOMAS RD"),
@@ -165,7 +166,8 @@ def build(as_of: dt.date | None = None) -> dict:
     as_of = as_of or dt.date.today()
     r = R.build(as_of)
     c, t, ti = r["crashes"], r["rates"], r["rates_injured"]
-    lats = R.intersection_latitudes(cr.load_units())
+    units = cr.load_units()
+    lats = R.intersection_latitudes(units)
     street_rates = [{"street": s, "reverse_lanes": s in cr.REVERSE_LANE_STREETS,
                      **{k: _r(t.loc[s, k]) for k in ["reverse_rate", "outside_rate", "am_rate", "pm_rate",
                                                      "reverse_ratio", "am_ratio", "pm_ratio"]},
@@ -202,6 +204,7 @@ def build(as_of: dt.date | None = None) -> dict:
         "tube_counts": tube_daily(lats),
         "costs": costs.cost_comparison(c, r["stretches"], r["weekdays"]),
         "lane_load": lanes.lane_load(),
+        "am_vs_pm": am_pm.am_vs_pm(c, units, r["stretches"], r["weekdays"]),
         "hourly_traffic_counted": None,  # filled below from the tube-site placement
         "notes": r["notes"],
     }

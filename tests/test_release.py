@@ -87,3 +87,19 @@ def test_adot_costs(d):
 
 def test_cost_per_excess_crash(d):
     assert d["costs"]["economic_per_excess_crash"] == pytest.approx(33_000, abs=1_500)
+
+
+def test_am_vs_pm(d):
+    """Why the evening is worse (claims rules): the figures the site quotes."""
+    a = d["am_vs_pm"]["ratios"]
+    # same-direction sideswipes on 7th St: about 5x usual in the evening, about 2x in the morning
+    assert a["7th St"]["sideswipe_same"]["pm"] == pytest.approx(5.0, abs=0.1)
+    assert a["7th St"]["sideswipe_same"]["am"] == pytest.approx(2.1, abs=0.1)
+    # northbound left-turn crashes in the evening: about 5x on both 7s, under 1.5x on the nearby streets
+    assert a["7th St"]["nb_left_turn"]["pm"] == pytest.approx(5.6, abs=0.1)
+    assert a["7th Ave"]["nb_left_turn"]["pm"] == pytest.approx(5.0, abs=0.1)
+    assert a["nearby"]["nb_left_turn"]["pm"] == pytest.approx(1.44, abs=0.03)
+    # the excess runs in the direction the lane serves
+    assert a["7th St"]["nb_only"]["pm"] > 3.5 and a["7th St"]["sb_only"]["am"] > 1.7
+    e = d["am_vs_pm"]["evening_nb_left_turn"]
+    assert e["crashes"] == 144 and e["hit_by_northbound_going_straight"] == 104 and e["other_vehicle_in_center_lane"] == 68
