@@ -16,6 +16,7 @@ from . import crashes as cr
 from . import paths
 from . import rates as R
 from . import costs
+from . import lanes
 
 RELEASE = paths.ROOT / "release"
 MILE_SEGMENTS = [("McDowell–Thomas", "MCDOWELL RD", "THOMAS RD"),
@@ -195,6 +196,7 @@ def build(as_of: dt.date | None = None) -> dict:
         "reverse_lane_use": reverse_lane_use(),
         "tube_counts": tube_daily(lats),
         "costs": costs.cost_comparison(c, r["stretches"], r["weekdays"]),
+        "lane_load": lanes.lane_load(),
         "notes": r["notes"],
     }
     RELEASE.mkdir(exist_ok=True)

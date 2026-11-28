@@ -4,7 +4,7 @@ Every input file, kept exactly as received. The SHA-256 fingerprint proves a fil
 
 ## 2026: City of Phoenix Midtown Core Transportation Study (WSP)
 
-Received from the City of Phoenix as three zip files, downloaded 2026-11-25. Per the Chat agent's handoff, the material came through a public records request. The request number and date are still to be confirmed.
+Received from the City of Phoenix through a public records request (confirmed by Jeremy Thacker, 2026-11-28) as three zip files, downloaded 2026-11-25. The request number and date are still to be recorded here.
 
 | File | SHA-256 | Contents |
 |---|---|---|

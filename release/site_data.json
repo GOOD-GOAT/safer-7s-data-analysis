@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-11-28T19:11:53Z",
+  "built": "2026-11-28T19:28:17Z",
   "as_of": "2026-11-28",
   "crash_years": "2021-2025",
   "crash_records_through": "2025-12-31",
@@ -1327,6 +1327,148 @@
    },
    "economic_per_year": 2980000.0,
    "comprehensive_per_year": 8980000.0
+  }
+ },
+ "lane_load": {
+  "evening": {
+   "direction": "NB",
+   "sites": [
+    {
+     "site_id": 67,
+     "site": "N 7th St S.O E Rose Ln",
+     "regular_lanes": 3,
+     "busiest_hour_starts": "17:00",
+     "per_lane_now": 522,
+     "reverse_lane_vehicles": 7,
+     "per_lane_if_shared": 525,
+     "increase_pct": 0.4
+    },
+    {
+     "site_id": 68,
+     "site": "N 7th Ave S.O W Rose Ln",
+     "regular_lanes": 3,
+     "busiest_hour_starts": "16:00",
+     "per_lane_now": 384,
+     "reverse_lane_vehicles": 113,
+     "per_lane_if_shared": 422,
+     "increase_pct": 9.8
+    },
+    {
+     "site_id": 69,
+     "site": "N 7th Ave S.O W Indianola Ave",
+     "regular_lanes": 3,
+     "busiest_hour_starts": "16:00",
+     "per_lane_now": 539,
+     "reverse_lane_vehicles": 112,
+     "per_lane_if_shared": 577,
+     "increase_pct": 6.9
+    },
+    {
+     "site_id": 70,
+     "site": "N 7th St S.O E Clarendon Ave",
+     "regular_lanes": 3,
+     "busiest_hour_starts": "16:30",
+     "per_lane_now": 529,
+     "reverse_lane_vehicles": 29,
+     "per_lane_if_shared": 539,
+     "increase_pct": 1.8
+    },
+    {
+     "site_id": 71,
+     "site": "N 7th St S.O E Colter St",
+     "regular_lanes": 3,
+     "busiest_hour_starts": "16:00",
+     "per_lane_now": 523,
+     "reverse_lane_vehicles": 132,
+     "per_lane_if_shared": 567,
+     "increase_pct": 8.4
+    },
+    {
+     "site_id": 72,
+     "site": "N 7th Ave S.O W Colter St",
+     "regular_lanes": 3,
+     "busiest_hour_starts": "16:00",
+     "per_lane_now": 415,
+     "reverse_lane_vehicles": 33,
+     "per_lane_if_shared": 426,
+     "increase_pct": 2.7
+    }
+   ],
+   "increase_pct_min": 0.4,
+   "increase_pct_max": 9.8,
+   "per_lane_if_shared_max": 577,
+   "per_lane_now_min": 384,
+   "per_lane_now_max": 539
+  },
+  "morning": {
+   "direction": "SB",
+   "sites": [
+    {
+     "site_id": 67,
+     "site": "N 7th St S.O E Rose Ln",
+     "regular_lanes": 2,
+     "busiest_hour_starts": "07:15",
+     "per_lane_now": 705,
+     "reverse_lane_vehicles": 337,
+     "per_lane_if_shared": 874,
+     "increase_pct": 23.9
+    },
+    {
+     "site_id": 68,
+     "site": "N 7th Ave S.O W Rose Ln",
+     "regular_lanes": 2,
+     "busiest_hour_starts": "07:15",
+     "per_lane_now": 529,
+     "reverse_lane_vehicles": 332,
+     "per_lane_if_shared": 695,
+     "increase_pct": 31.4
+    },
+    {
+     "site_id": 69,
+     "site": "N 7th Ave S.O W Indianola Ave",
+     "regular_lanes": 2,
+     "busiest_hour_starts": "07:30",
+     "per_lane_now": 656,
+     "reverse_lane_vehicles": 206,
+     "per_lane_if_shared": 758,
+     "increase_pct": 15.7
+    },
+    {
+     "site_id": 70,
+     "site": "N 7th St S.O E Clarendon Ave",
+     "regular_lanes": 2,
+     "busiest_hour_starts": "07:30",
+     "per_lane_now": 606,
+     "reverse_lane_vehicles": 295,
+     "per_lane_if_shared": 754,
+     "increase_pct": 24.3
+    },
+    {
+     "site_id": 71,
+     "site": "N 7th St S.O E Colter St",
+     "regular_lanes": 2,
+     "busiest_hour_starts": "07:15",
+     "per_lane_now": 677,
+     "reverse_lane_vehicles": 453,
+     "per_lane_if_shared": 904,
+     "increase_pct": 33.5
+    },
+    {
+     "site_id": 72,
+     "site": "N 7th Ave S.O W Colter St",
+     "regular_lanes": 2,
+     "busiest_hour_starts": "07:30",
+     "per_lane_now": 502,
+     "reverse_lane_vehicles": 282,
+     "per_lane_if_shared": 644,
+     "increase_pct": 28.1
+    }
+   ],
+   "increase_pct_min": 15.7,
+   "increase_pct_max": 33.5,
+   "per_lane_if_shared_max": 904,
+   "per_lane_now_min": 502,
+   "per_lane_now_max": 705
   }
  },
  "notes": [

@@ -66,3 +66,11 @@ def test_costs(d):
     assert c["city_sign_change_2024_dollars"] == 2_620_000
     assert c["reverse_hours"]["economic_per_year"] == pytest.approx(4_300_000, abs=50_000)
     assert c["evening"]["economic_per_year"] > c["city_sign_change_2024_dollars"]
+
+
+def test_lane_load(d):
+    ev, am = d["lane_load"]["evening"], d["lane_load"]["morning"]
+    assert ev["increase_pct_min"] == pytest.approx(0.4, abs=0.05) and ev["increase_pct_max"] == pytest.approx(9.8, abs=0.05)
+    assert ev["per_lane_if_shared_max"] == 577
+    assert am["increase_pct_min"] == pytest.approx(15.7, abs=0.05) and am["increase_pct_max"] == pytest.approx(33.5, abs=0.05)
+    assert all(s["regular_lanes"] == 3 for s in ev["sites"]) and all(s["regular_lanes"] == 2 for s in am["sites"])
