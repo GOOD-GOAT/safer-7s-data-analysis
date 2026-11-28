@@ -54,6 +54,7 @@ def test_counter(d):
 def test_reverse_lane_use_evening_rose_ln(d):
     r = next(x for x in d["reverse_lane_use"] if x["site"].endswith("Rose Ln") and "7th St" in x["site"] and x["direction"] == "NB")
     assert r["reverse_lane_per_hour"] == pytest.approx(17.0, abs=0.1) and r["share"] == pytest.approx(0.011, abs=0.001)
+    assert r["all_lanes_per_hour"] == pytest.approx(1532, abs=1)
 
 
 def test_sources_fingerprinted(d):

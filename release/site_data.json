@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-11-28T20:35:52Z",
+  "built": "2026-11-28T20:57:45Z",
   "as_of": "2026-11-28",
   "crash_years": "2021-2025",
   "crash_records_through": "2025-12-31",
@@ -1039,84 +1039,96 @@
    "direction": "NB",
    "period": "evening reversal 4-6 p.m.",
    "reverse_lane_per_hour": 17.0,
-   "share": 0.011
+   "share": 0.011,
+   "all_lanes_per_hour": 1532.0
   },
   {
    "site": "N 7th St S.O E Rose Ln",
    "direction": "SB",
    "period": "morning reversal 6-9 a.m.",
    "reverse_lane_per_hour": 278.7,
-   "share": 0.213
+   "share": 0.213,
+   "all_lanes_per_hour": 1311.0
   },
   {
    "site": "N 7th Ave S.O W Rose Ln",
    "direction": "NB",
    "period": "evening reversal 4-6 p.m.",
    "reverse_lane_per_hour": 103.5,
-   "share": 0.091
+   "share": 0.091,
+   "all_lanes_per_hour": 1141.0
   },
   {
    "site": "N 7th Ave S.O W Rose Ln",
    "direction": "SB",
    "period": "morning reversal 6-9 a.m.",
    "reverse_lane_per_hour": 175.7,
-   "share": 0.195
+   "share": 0.195,
+   "all_lanes_per_hour": 900.0
   },
   {
    "site": "N 7th Ave S.O W Indianola Ave",
    "direction": "NB",
    "period": "evening reversal 4-6 p.m.",
    "reverse_lane_per_hour": 95.0,
-   "share": 0.058
+   "share": 0.058,
+   "all_lanes_per_hour": 1634.0
   },
   {
    "site": "N 7th Ave S.O W Indianola Ave",
    "direction": "SB",
    "period": "morning reversal 6-9 a.m.",
    "reverse_lane_per_hour": 151.7,
-   "share": 0.132
+   "share": 0.132,
+   "all_lanes_per_hour": 1148.0
   },
   {
    "site": "N 7th St S.O E Clarendon Ave",
    "direction": "NB",
    "period": "evening reversal 4-6 p.m.",
    "reverse_lane_per_hour": 35.5,
-   "share": 0.023
+   "share": 0.023,
+   "all_lanes_per_hour": 1543.0
   },
   {
    "site": "N 7th St S.O E Clarendon Ave",
    "direction": "SB",
    "period": "morning reversal 6-9 a.m.",
    "reverse_lane_per_hour": 220.0,
-   "share": 0.188
+   "share": 0.188,
+   "all_lanes_per_hour": 1170.0
   },
   {
    "site": "N 7th St S.O E Colter St",
    "direction": "NB",
    "period": "evening reversal 4-6 p.m.",
    "reverse_lane_per_hour": 144.5,
-   "share": 0.09
+   "share": 0.09,
+   "all_lanes_per_hour": 1608.0
   },
   {
    "site": "N 7th St S.O E Colter St",
    "direction": "SB",
    "period": "morning reversal 6-9 a.m.",
    "reverse_lane_per_hour": 298.0,
-   "share": 0.225
+   "share": 0.225,
+   "all_lanes_per_hour": 1325.0
   },
   {
    "site": "N 7th Ave S.O W Colter St",
    "direction": "NB",
    "period": "evening reversal 4-6 p.m.",
    "reverse_lane_per_hour": 38.5,
-   "share": 0.032
+   "share": 0.032,
+   "all_lanes_per_hour": 1216.0
   },
   {
    "site": "N 7th Ave S.O W Colter St",
    "direction": "SB",
    "period": "morning reversal 6-9 a.m.",
    "reverse_lane_per_hour": 169.7,
-   "share": 0.181
+   "share": 0.181,
+   "all_lanes_per_hour": 939.0
   }
  ],
  "tube_counts": {

@@ -150,8 +150,10 @@ def tube_daily(lats: pd.DataFrame) -> dict:
 def reverse_lane_use() -> list[dict]:
     s = pd.read_csv(paths.BUILD / "counts" / "reverse_lane_summary.csv")
     s = s[(s["period"].str.startswith("morning") & s["direction"].eq("SB")) | (s["period"].str.startswith("evening") & s["direction"].eq("NB"))]
+    hours = {True: 3, False: 2}  # morning period 6-9 (3 h), evening 4-6 (2 h)
     return [{"site": r.site_name, "direction": r.direction, "period": r.period,
-             "reverse_lane_per_hour": _r(r.reverse_lane_per_hour, 1), "share": _r(r.reverse_lane_share, 3)}
+             "reverse_lane_per_hour": _r(r.reverse_lane_per_hour, 1), "share": _r(r.reverse_lane_share, 3),
+             "all_lanes_per_hour": _r(r.all_lanes_vehicles / hours[r.period.startswith("morning")], 0)}
             for r in s.itertuples()]
 
 
