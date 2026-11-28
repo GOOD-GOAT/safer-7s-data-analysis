@@ -48,6 +48,18 @@ Starts 2025-05-21 (ADR 0003). The confirmed part runs from 2025-05-21 to 2025-12
 
 **Decided (Jeremy, 2026-11-28; home ADR 0002): the counter uses the 2021-2025 average.** The 2025-rate row is kept for the method page.
 
+## Crash costs (new; not in the handoff)
+
+Excess crashes per year by severity (pattern method, both 7s, reverse hours): serious 2.4, minor 14.3, possible 13.0, no injury 100.1. Fatal crashes are excluded. Priced with FHWA per-crash unit costs (FHWA-SA-25-021, October 2025, 2024 dollars):
+
+| | Reverse hours | Evening only |
+|---|---|---|
+| Direct (economic) cost per year | **$4.3M** | **$3.0M** |
+| Comprehensive cost per year | $14.0M | $9.0M |
+| City's 2021 estimate to remove and replace all reverse-lane signs, both streets | $2.30M in 2021 dollars = **$2.62M** in 2024 dollars (USDOT multiplier 1.14) | |
+
+No published cost exists for ending only the evening reversal. The site claims "cost to the public", not "cost to the City", because the federal data separate government costs only as "state and local governments combined".
+
 ## Crash types and counts
 
 | Figure | Handoff | Recomputed |

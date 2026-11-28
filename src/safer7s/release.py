@@ -15,6 +15,7 @@ import pandas as pd
 from . import crashes as cr
 from . import paths
 from . import rates as R
+from . import costs
 
 RELEASE = paths.ROOT / "release"
 MILE_SEGMENTS = [("McDowell–Thomas", "MCDOWELL RD", "THOMAS RD"),
@@ -193,6 +194,7 @@ def build(as_of: dt.date | None = None) -> dict:
         "counter": counter_block(c, t, ti, as_of),
         "reverse_lane_use": reverse_lane_use(),
         "tube_counts": tube_daily(lats),
+        "costs": costs.cost_comparison(c, r["stretches"], r["weekdays"]),
         "notes": r["notes"],
     }
     RELEASE.mkdir(exist_ok=True)

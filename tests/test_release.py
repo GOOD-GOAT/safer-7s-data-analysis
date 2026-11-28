@@ -58,3 +58,11 @@ def test_reverse_lane_use_evening_rose_ln(d):
 
 def test_sources_fingerprinted(d):
     assert d["meta"]["sources"]["Crash_Data.zip"] == "0136e90ac9828d43d932e180271c2ca459a055b329803c17cc302d5a37729341"
+
+
+def test_costs(d):
+    c = d["costs"]
+    assert c["fatal_excluded"] is True
+    assert c["city_sign_change_2024_dollars"] == 2_620_000
+    assert c["reverse_hours"]["economic_per_year"] == pytest.approx(4_300_000, abs=50_000)
+    assert c["evening"]["economic_per_year"] > c["city_sign_change_2024_dollars"]

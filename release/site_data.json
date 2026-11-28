@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-11-28T18:56:06Z",
+  "built": "2026-11-28T19:07:48Z",
   "as_of": "2026-11-28",
   "crash_years": "2021-2025",
   "crash_records_through": "2025-12-31",
@@ -1297,6 +1297,37 @@
     "in_reach": true
    }
   ]
+ },
+ "costs": {
+  "sources": {
+   "unit_costs": "FHWA Crash Costs for Highway Safety Analysis fact sheet, FHWA-SA-25-021 (Oct 2025), per crash, 2024 dollars",
+   "city_cost": "Burgess & Niple, 7's Reverse Lane Study (Dec 2021), pp. 3-4: reverse-lane sign removal and replacement, 2021 dollars",
+   "inflation": "USDOT Benefit-Cost Analysis Guidance, 2026 Update (Dec 2025), Table A-7, 2021 to 2024 multiplier 1.14"
+  },
+  "fatal_excluded": true,
+  "basis": "per crash, 2024 dollars, excess per year 2021-2025 (pattern method)",
+  "city_sign_change_2021_dollars": 2300000,
+  "city_sign_change_2024_dollars": 2620000.0,
+  "reverse_hours": {
+   "excess_per_year": {
+    "serious": 2.4,
+    "minor": 14.3,
+    "possible": 13.0,
+    "no_injury": 100.1
+   },
+   "economic_per_year": 4300000.0,
+   "comprehensive_per_year": 13970000.0
+  },
+  "evening": {
+   "excess_per_year": {
+    "serious": 1.6,
+    "minor": 9.4,
+    "possible": 6.1,
+    "no_injury": 81.0
+   },
+   "economic_per_year": 2980000.0,
+   "comprehensive_per_year": 8980000.0
+  }
  },
  "notes": [
   "7th Ave: no latitude for count location 65 US 10 RAMPS; bridged by its neighbours",
