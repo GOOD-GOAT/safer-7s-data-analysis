@@ -143,3 +143,15 @@ def test_slide26_transcription_complete():
     from safer7s import traffic_trend as T
     s = pd.read_csv(T.SLIDE26)
     assert len(s) == 12 and s["adt_2030_forecast"].gt(s["adt_2005"]).all()
+
+
+def test_council_2010_votes_match_minutes():
+    """Dec 14, 2010 minutes pp. 6-7, read from the scan on 2026-11-28. The majority-of-the-full-Council reason is
+    quoted on its own, never attached to the pilot motion alone."""
+    from safer7s import traffic_trend as T
+    c = T.DOCUMENTS["council_2010"]
+    assert [(m["for"], m["against"], m["result"]) for m in c["motions"]] == [
+        (4, 3, "failed"), (4, 3, "failed"), (4, 2, "failed"), (5, 1, "passed")]
+    assert all(m["for"] > m["against"] for m in c["motions"])
+    assert c["full_council_seats"] // 2 + 1 == 5
+    assert "pilot_motion" not in c

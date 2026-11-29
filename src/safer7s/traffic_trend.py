@@ -70,7 +70,19 @@ DOCUMENTS = {
     },
     "council_2010": {
         "source": "City Council Policy Session minutes, December 14, 2010",
-        "pilot_motion": "one-year pilot removing the 7th Avenue reverse lanes (three lanes southbound, two northbound): 4 voted for and 3 against, but it failed; the minutes record that the item needed a majority of the full Council",
+        # Minutes pp. 6-7. Nine seats; Johnson and DiCiccio absent, Neely by phone and gone before the sign vote.
+        # The "majority of the full Council" sentence is written in the paragraph on the substitute motion and
+        # speaks of "the item"; the pilot and sign motions are recorded only as "failed". Never attach the reason
+        # to the pilot motion alone (corrected 2026-11-28).
+        "motions": [
+            {"motion": "one-year pilot removing the 7th Avenue reverse lanes (three lanes southbound, two northbound), with the Task Force recommendations", "for": 4, "against": 3, "result": "failed", "page": 6},
+            {"motion": "substitute: staff to research the idea and return after the first of the year with costs and traffic impact, with the Task Force recommendations", "for": 4, "against": 3, "result": "failed", "page": 6},
+            {"motion": "remove the reverse-lane signs on 7th Street and 7th Avenue for one year", "for": 4, "against": 2, "result": "failed", "page": 7},
+            {"motion": "accept the Ad Hoc Task Force recommendations", "for": 5, "against": 1, "result": "passed", "page": 7},
+        ],
+        "majority_rule": "Due to the nature of the item, it required a majority of the full Council to pass.",
+        "majority_rule_page": 6,
+        "full_council_seats": 9,
     },
     "study_2021": {
         "source": "Burgess & Niple, 7's Reverse Lane Study, December 2021",

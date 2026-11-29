@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-11-29T00:56:56Z",
+  "built": "2026-11-29T03:13:38Z",
   "as_of": "2026-11-28",
   "crash_years": "2021-2025",
   "crash_records_through": "2025-12-31",
@@ -2912,7 +2912,39 @@
    },
    "council_2010": {
     "source": "City Council Policy Session minutes, December 14, 2010",
-    "pilot_motion": "one-year pilot removing the 7th Avenue reverse lanes (three lanes southbound, two northbound): 4 voted for and 3 against, but it failed; the minutes record that the item needed a majority of the full Council"
+    "motions": [
+     {
+      "motion": "one-year pilot removing the 7th Avenue reverse lanes (three lanes southbound, two northbound), with the Task Force recommendations",
+      "for": 4,
+      "against": 3,
+      "result": "failed",
+      "page": 6
+     },
+     {
+      "motion": "substitute: staff to research the idea and return after the first of the year with costs and traffic impact, with the Task Force recommendations",
+      "for": 4,
+      "against": 3,
+      "result": "failed",
+      "page": 6
+     },
+     {
+      "motion": "remove the reverse-lane signs on 7th Street and 7th Avenue for one year",
+      "for": 4,
+      "against": 2,
+      "result": "failed",
+      "page": 7
+     },
+     {
+      "motion": "accept the Ad Hoc Task Force recommendations",
+      "for": 5,
+      "against": 1,
+      "result": "passed",
+      "page": 7
+     }
+    ],
+    "majority_rule": "Due to the nature of the item, it required a majority of the full Council to pass.",
+    "majority_rule_page": 6,
+    "full_council_seats": 9
    },
    "study_2021": {
     "source": "Burgess & Niple, 7's Reverse Lane Study, December 2021",
