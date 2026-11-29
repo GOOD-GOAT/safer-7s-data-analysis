@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-11-29T03:13:38Z",
+  "built": "2026-11-29T03:22:10Z",
   "as_of": "2026-11-28",
   "crash_years": "2021-2025",
   "crash_records_through": "2025-12-31",
@@ -11,7 +11,11 @@
   "outside_reverse_hours": "the other counted weekday hours: 5, 9, 11, 12, 13, 15, 18",
   "weekdays_2021_2025": 1304,
   "sources": {
+   "2010-08-31_ad-hoc-task-force-minutes.pdf": "aaedf1872e66ff856720deb7de40d39249fc111ac40bc9a5444a57e73b118427",
+   "2010-09-21_ad-hoc-task-force-minutes.pdf": "375f93f2d293693659d87b802efee8e38b523fe77e41f17fff8ec7f97456bf1a",
    "2010-10-06_reverse-lanes-public-hearing-presentation.pdf": "4b8e275a15eaa8240f805e5ee59865764fce293859aaae4edd260f6a1eb2bc6b",
+   "2010-11-22_ad-hoc-task-force-minutes_pages-1-5.pdf": "e67cf10565f3c3fe2a3501a15a31d41b4de0b4ef1344f9dea9cb7d4b6dd38deb",
+   "2010-12-01_ad-hoc-task-force-minutes.pdf": "f8641a1469cf4e1a2716f8f1ffcade689a3cf3109ae9585fb370aa683c6e76cf",
    "2010-12-14_city-council-policy-session-minutes.pdf": "3f6f3201c2c8b9667135dc4b45c1e3c6a39bbee64f528b06dd9ca3dac4048615",
    "2010-12-14_city-council-report_reverse-lanes.pdf": "355f7eb2b5b1fa21144c7166960af9ad1091608be27e368629f798b2892e6056",
    "reverse-lanes-study-2021.pdf": "c29c007f0e46a05ac626e13b4d6cece36de44752c9076b9238e02811d215a1f0",
