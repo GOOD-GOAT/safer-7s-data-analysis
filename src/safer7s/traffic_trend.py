@@ -70,7 +70,7 @@ DOCUMENTS = {
     },
     "council_2010": {
         "source": "City Council Policy Session minutes, December 14, 2010",
-        "pilot_motion": "one-year pilot removing the 7th Avenue reverse lanes (three lanes southbound, two northbound): failed 4-3 (it needed a majority of the full Council)",
+        "pilot_motion": "one-year pilot removing the 7th Avenue reverse lanes (three lanes southbound, two northbound): 4 voted for and 3 against, but it failed; the minutes record that the item needed a majority of the full Council",
     },
     "study_2021": {
         "source": "Burgess & Niple, 7's Reverse Lane Study, December 2021",
