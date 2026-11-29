@@ -103,3 +103,43 @@ def test_am_vs_pm(d):
     assert a["7th St"]["nb_only"]["pm"] > 3.5 and a["7th St"]["sb_only"]["am"] > 1.7
     e = d["am_vs_pm"]["evening_nb_left_turn"]
     assert e["crashes"] == 144 and e["hit_by_northbound_going_straight"] == 104 and e["other_vehicle_in_center_lane"] == 68
+
+
+def test_traffic_trend_peak_hour(d):
+    """Traffic is down since the 2021 study (claims rules): same intersections, same peak-hour definition."""
+    p = d["traffic_trend"]["peak_hour"]
+    assert p["streets"]["7th St"]["intersections"] == 16 and p["streets"]["7th Ave"]["intersections"] == 13
+    assert p["streets"]["7th St"]["am_sb"]["y2018"] == 35594 and p["streets"]["7th Ave"]["pm_nb"]["y2018"] == 27516
+    assert p["streets"]["7th St"]["am_sb"]["change"] == pytest.approx(-0.28, abs=0.005)
+    assert p["streets"]["7th St"]["pm_nb"]["change"] == pytest.approx(-0.29, abs=0.005)
+    assert p["streets"]["7th Ave"]["am_sb"]["change"] == pytest.approx(-0.32, abs=0.005)
+    assert p["streets"]["7th Ave"]["pm_nb"]["change"] == pytest.approx(-0.31, abs=0.005)
+    # every intersection fell, in both peaks
+    for r in p["intersections"]:
+        assert r["am_change"] < 0 and r["pm_change"] < 0, r["location_2026"]
+    assert p["dates_2018"] == ["11/27/2018", "11/29/2018"] and p["dates_2026"] == ["2026-04-28"]
+
+
+def test_traffic_trend_daily(d):
+    """2026 daily counts against the 2010 deck's 2005 counts and 2030 forecast, same one-mile stretches."""
+    t = d["traffic_trend"]["daily"]
+    # the transcription of slide 26 (data/transcribed/), pinned value by value through the matched stretches
+    got = {(r["street"], r["segment"]): (r["y2005"], r["forecast_2030"], r["y2026"]) for r in t["stretches"]}
+    assert got == {
+        ("7th Ave", "McDowell–Thomas"): (34500, 44400, 33679), ("7th Ave", "Thomas–Indian School"): (35600, 42500, 28494),
+        ("7th Ave", "Camelback–Bethany Home"): (35900, 40100, 20464), ("7th Ave", "Bethany Home–Glendale"): (28100, 35000, 18514),
+        ("7th St", "McDowell–Thomas"): (41300, 45900, 30587), ("7th St", "Thomas–Indian School"): (37700, 42300, 28543),
+        ("7th St", "Camelback–Bethany Home"): (37800, 39600, 26210), ("7th St", "Bethany Home–Glendale"): (32600, 37400, 27188),
+    }
+    assert t["streets"]["7th St"]["change_vs_2005"] == pytest.approx(-0.25, abs=0.005)
+    assert t["streets"]["7th Ave"]["change_vs_2005"] == pytest.approx(-0.25, abs=0.005)
+    assert t["streets"]["7th St"]["change_vs_forecast"] == pytest.approx(-0.32, abs=0.005)
+    assert t["streets"]["7th Ave"]["change_vs_forecast"] == pytest.approx(-0.38, abs=0.005)
+    assert d["traffic_trend"]["documents"]["study_2021"]["numeric_traffic_forecast"] is None
+
+
+def test_slide26_transcription_complete():
+    import pandas as pd
+    from safer7s import traffic_trend as T
+    s = pd.read_csv(T.SLIDE26)
+    assert len(s) == 12 and s["adt_2030_forecast"].gt(s["adt_2005"]).all()

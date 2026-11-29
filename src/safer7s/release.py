@@ -19,6 +19,7 @@ from . import costs
 from . import lanes
 from . import hourly_traffic as HT
 from . import am_pm
+from . import traffic_trend as TT
 
 RELEASE = paths.ROOT / "release"
 MILE_SEGMENTS = [("McDowell–Thomas", "MCDOWELL RD", "THOMAS RD"),
@@ -209,6 +210,7 @@ def build(as_of: dt.date | None = None) -> dict:
         "notes": r["notes"],
     }
     data["hourly_traffic_counted"] = HT.hourly_traffic(data["tube_counts"]["sites"])
+    data["traffic_trend"] = TT.traffic_trend(data["tube_counts"]["sites"], data["segment_rates"])
     RELEASE.mkdir(exist_ok=True)
     (RELEASE / "site_data.json").write_text(json.dumps(data, indent=1, default=str, allow_nan=False))
     write_map_data(c)
